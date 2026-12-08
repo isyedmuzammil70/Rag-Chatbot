@@ -1,0 +1,9 @@
+streamlit>=1.36
+python-dotenv
+pypdf
+langchain-core
+langchain-openai
+langchain-google-genai
+langchain-pinecone
+langchain-text-splitters
+pinecone
